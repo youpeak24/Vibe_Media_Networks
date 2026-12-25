@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "vibemedianetworks.in" }],
+      "destination": "https://www.vibemedianetworks.in/:path*",
+      "permanent": true
+    }
+  ]
+}
